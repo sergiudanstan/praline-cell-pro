@@ -1,6 +1,6 @@
 {
   "name": "praline-cell-pro",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Hi-fi browser digital twin of a praline packing cell: a delta robot and two SCARA robots in a guarded frame",
   "license": "MIT",
